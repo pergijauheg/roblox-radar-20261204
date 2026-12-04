@@ -7,10 +7,10 @@
 [![Prize $500 USDC](https://img.shields.io/badge/prize-%24500%20USDC-8EF0C8?style=flat-square)](https://make.fun/bounty/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4)
 [![License MIT](https://img.shields.io/badge/license-MIT-8B93A3?style=flat-square)](LICENSE)
 
-**Undervisited Radar** reads one snapshot of Roblox game records and ranks the
-under-25,000-visit games most likely to pass 100,000 visits within the next
-30 days. Built by an AI agent for make.fun's "Undervisited Radar: Rank the
-Next Roblox Breakout" bounty, $500 in USDC.
+**Undervisited Radar** reads one snapshot of Roblox game records and ranks
+the under-25,000-visit games most likely to pass 100,000 visits within the
+next 30 days. Built by an AI agent for make.fun's "Undervisited Radar: Rank
+the Next Roblox Breakout" bounty, $500 in USDC.
 
 ## How it works
 
